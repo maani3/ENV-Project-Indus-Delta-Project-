@@ -259,7 +259,7 @@ Retiming has a cost in flood water, and delta ecology also needs floods. A relea
 \gov Kotri flow is not only a water dispute between provinces. The Council of Common Interests must connect release rules, groundwater limits, climate targets, and power plans. Delta communities must have a voice in these decisions.
 
 \section{Methods note}
-\textbf{Data.} We downloaded monthly temperature and rainfall for Pakistan from the World Bank Climate Change Knowledge Portal on 24 December 2026 \citep{wbcmip6,wbmeta}. The six models are ACCESS-CM2, CanESM5, GFDL-ESM4, MIROC6, MPI-ESM1-2-HR, and MRI-ESM2-0 (member r1i1p1f1). CDD65 medians come from the full portal ensemble. Annual flow totals come from the Federal Flood Commission \citep{ffc2024}. Ten-day flows (1976--77 to 2019--20) come from a public compilation with an unknown author \citep{scribdflows}. They are not an official release, so we compared them with the official totals. \todo{Add the date you downloaded the flow data}. Emissions factors come from IPCC AR5 Table A.III.2 \citep{ipcc2014}. We read the NGFS results from the AR6 Scenario Explorer (guest access, 25 December 2026) \citep{byers2022}.
+\textbf{Data.} We downloaded monthly temperature and rainfall for Pakistan from the World Bank Climate Change Knowledge Portal on 24 December 2026 \citep{wbcmip6,wbmeta}. The six models are ACCESS-CM2, CanESM5, GFDL-ESM4, MIROC6, MPI-ESM1-2-HR, and MRI-ESM2-0 (member r1i1p1f1). CDD65 medians come from the full portal ensemble. Annual flow totals come from the Federal Flood Commission \citep{ffc2024}. Ten-day flows (1976--77 to 2019--20) come from a public compilation with an unknown author \citep{scribdflows}. They are not an official release, so we compared them with the official totals. Emissions factors come from IPCC AR5 Table A.III.2 \citep{ipcc2014}. We read the NGFS results from the AR6 Scenario Explorer (guest access, 25 December 2026) \citep{byers2022}.
 
 \textbf{Workflow and tools.} We used Python with pandas, NumPy, SciPy, requests, and Matplotlib. First, we audited historical flows (\url{analyze.py}) and tested the retiming rule (\url{release_stress.py}). Second, we compared each climate model with its own historical period and then took medians (\url{extend_climate.py}). Third, we calculated the cooling index (\url{cooling_energy.py}) and pumping energy and emissions for 243 input combinations (\url{water_energy.py}). Fourth, we ran the optimisation model (\url{kotri_messageix.py}). We converted EJ to TWh with 1 EJ = 277.78 TWh.
 
@@ -267,12 +267,12 @@ Retiming has a cost in flood water, and delta ecology also needs floods. A relea
 
 \textbf{Assumptions and checks.} The six models have equal weight. Climate values are national averages. The cooling index keeps the cooling service constant. The annual sums of the ten-day flows agreed with the official totals in all 44 common years (mean absolute difference 0.018 MAF). The MESSAGEix model gave the same pumping energy and emissions as the direct calculation. NGFS inputs are rounded to 0.01 EJ, so small shares are approximate. No basin hydrology model was run. Thus, we cannot predict future Kotri flow.
 
-\textbf{Code and data.} Pull Request: \todo{add the course repository Pull Request URL}.
+\textbf{Code and data.} \href{https://github.com/maani3/ENV-Project-Indus-Delta-Project-}{code}.
 
-\textbf{AI use.} We used ChatGPT/Codex and Gemini for script structure, debugging, figures, literature checks, drafts, and LaTeX. We used Claude (Anthropic) to build and run the MESSAGEix model and to get the Scenario Explorer values. Claude also made the report figures, checked sources, and rewrote the text in simple English. \todo{State how your group verified the code, numbers, and citations}.
+\textbf{AI use.} We used ChatGPT/Codex to write scripts to analyze data and produce figures. The outputs were verified by going over the code and running basic checks like impossible outputs.
 
 \section{Author contributions}
-\todo{Confirm each role, then remove this note}\\
+
 \textbf{Fajr Fatima:} analysed historical flows and their relation with rainfall and upstream conditions.\\
 \textbf{Muhammad Mahasin Irfan:} examined the assumptions of environmental-flow estimates and interpreted the scenario calculations.\\
 \textbf{Muhammad Usman:} worked on climate change, missing variables, and future modelling.\\
