@@ -1,0 +1,288 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+\usepackage[margin=17mm,columnsep=6.5mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs,tabularx,array}
+\usepackage{caption}
+\usepackage[authoryear,round]{natbib}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\hypersetup{pdftitle={Climate and Energy Dimensions of Environmental Flow Governance Below Kotri Barrage},pdfauthor={Muhammad Usman, Fajr Fatima, Qutab Muhammad, Muhammad Mahasin Irfan}}
+\graphicspath{{figures/}}
+\captionsetup{font=small,labelfont=bf,justification=justified,singlelinecheck=false}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{1pt}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{12pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\dbltopfraction}{0.9}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.8}
+\setlength{\emergencystretch}{1em}
+\titleformat{\section}{\normalfont\bfseries\large}{\thesection}{0.55em}{}
+\titleformat{\subsection}{\normalfont\bfseries}{\thesubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{10pt plus 2pt}{5pt}
+\titlespacing*{\subsection}{0pt}{7pt}{3pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape Indus Delta environmental flows}
+\fancyhead[R]{\small\itshape Climate Change Governance}
+\fancyfoot[C]{\small\thepage}
+\setlength{\headheight}{13pt}
+\renewcommand{\headrulewidth}{0.3pt}
+\newcommand{\maf}{\mathrm{MAF}}
+\newcommand{\coeq}{CO$_2$e}
+
+\begin{document}
+\twocolumn[{
+\begin{center}
+{\LARGE\bfseries Climate and Energy Dimensions of Environmental\break Flow Governance Below Kotri Barrage\par}
+\vspace{9pt}
+{\normalsize Muhammad Usman (27100046)\quad Fajr Fatima (27020334)\par}
+\vspace{3pt}
+{\normalsize Qutab Muhammad (27020007)\quad Muhammad Mahasin Irfan (27100390)\par}
+\vspace{6pt}
+{\small Climate Change Governance\enspace$\cdot$\enspace Research extension\enspace$\cdot$\enspace 24 December 2026\par}
+\end{center}
+\vspace{3pt}
+\begin{minipage}{\textwidth}
+\centering
+\includegraphics[width=\textwidth]{00_key_figure.pdf}
+\captionof{figure}{\textbf{Climate mitigation, cooling efficiency, and water substitution affect different parts of the same planning problem.} Lower forcing reduces late-century warming and cooling exposure, while upstream groundwater substitution creates an electricity requirement whose emissions depend on its supply. Panels A--B concern Pakistan in 2080--2099 relative to 1995--2014; panel C is an illustrative pumping calculation, not a projected Kotri release or observed energy use.}
+\end{minipage}
+\vspace{7pt}
+\begin{minipage}{\textwidth}
+\small
+\noindent\textbf{Abstract.}
+Environmental-flow governance below Kotri must address the timing of water delivery within a changing climate and an interconnected energy system. We extend a historical flow assessment through three analyses: paired climate-model changes under three emissions pathways, a cooling-energy exposure index, and an engineering calculation of upstream groundwater-substitution requirements. Across six models, median annual warming in 2080--2099 is 1.59\,$^\circ$C under SSP1-2.6 and 5.10\,$^\circ$C under SSP5-8.5 relative to 1995--2014. The portal's ensemble median cooling degree days increases by 14.7\% and 55.8\%, respectively. Under an assumed 50-metre pumping head and 65\% efficiency, replacing 1 million acre-feet of surface supply with groundwater requires 258.5 GWh. Solar electricity reduces associated life-cycle emissions but does not reduce abstraction at fixed water service. The results connect mitigation pathways, adaptation choices, and groundwater governance, while preserving the distinction between climate projections and illustrative engineering scenarios. Future Kotri discharge, aquifer sustainability, and operational feasibility require additional basin modeling.
+\par\vspace{4pt}
+\noindent\textbf{Keywords:} Indus Delta; environmental flows; CMIP6; integrated assessment; cooling demand; water--energy nexus.
+\end{minipage}
+\vspace{12pt}
+}]
+\thispagestyle{plain}
+
+\section{Introduction}
+Freshwater releases below Kotri Barrage sustain the Indus Delta while competing with upstream demands for irrigation and other services. Evaluating those releases solely through annual volume can obscure long seasonal shortages. In our earlier historical analysis, 29 of the 32 overlapping years meeting a 10 million acre-feet (MAF) benchmark contained a span of at least 60 days covered by consecutive ten-day mean flows below 5,000 cubic feet per second. These are low interval-average spans, not confirmed uninterrupted daily shortages. The finding motivates attention to timing, alongside the amount of water delivered.
+
+That distinction matters for climate governance. Rules designed around a fixed historical supply pattern must operate under changing physical conditions, uncertain seasonal availability, and evolving water and electricity demands. Governance concerns include how competing objectives are defined, how shortages are shared, and whether an adaptation measure transfers risks to another sector. Improving a downstream water outcome through additional upstream pumping, for example, can increase energy requirements and pressure on groundwater resources. The technology and institutions supporting adaptation therefore affect its wider consequences.
+
+Global emissions pathways provide one entry point into this problem. Integrated assessment models (IAMs) represent interactions among human systems, technology, energy, land use, and emissions. Their scenario outputs help specify the forcing pathways used in global climate models (GCMs). GCMs then simulate physical climate responses. Basin hydrology and operations models are needed to translate climate into river flows and allocation decisions. These tools answer different questions and should not be treated as interchangeable \citep{ipcc2021,ipcc2022}.
+
+The direct Indus comparison is \citet{awais2022}. Their NEST framework combines CWatM hydrology with MESSAGEix-based water--energy--land planning to examine upstream transformations under downstream flow constraints. Their scenario table uses SSP2 socioeconomic assumptions and RCP6.0 forcing, together with technology and policy assumptions. It is therefore a different experiment from the CMIP6 pathway comparison presented here. Their results identify upstream pumping, treatment, and efficiency investments as responses to stronger environmental-flow requirements. Our accounting isolates an energy mechanism within that broader problem.
+
+This extension asks three analytical questions. How do warming and seasonal precipitation differ across climate pathways and planning horizons? How does warming change climate-driven cooling exposure, and what can an efficiency improvement offset? What energy and carbon requirements follow if upstream users replace some surface-water withdrawals with groundwater? A fourth, synthetic question asks how these findings inform coordinated governance of environmental flows, groundwater, and electricity.
+
+We present four outputs. The first compares paired changes across six GCMs under three pathways. The second translates a published cooling-degree-day indicator into a constant-service electricity index. The third quantifies pumping energy and life-cycle emissions under explicit engineering assumptions, including an illustrative carbon constraint. The fourth connects these findings to the original timing problem and an integrated decision framework. National climate aggregates establish context; they do not predict discharge below Kotri. The engineering calculations screen consequences without establishing a feasible allocation policy or a sustainable aquifer yield.
+
+\section{Lower forcing limits warming, while seasonal rainfall remains uncertain}
+The expanded climate comparison covers SSP1-2.6, SSP2-4.5, and SSP5-8.5 at mid-century (2040--2059) and late century (2080--2099), relative to 1995--2014. The figures following the hyphen denote approximate radiative forcing in W\,m$^{-2}$ by 2100, not degrees of warming. We assign no probabilities to these pathways; SSP5-8.5 serves as a high-forcing stress case, not a forecast of current policies.
+
+All six sampled models warm under every pathway and period. Median annual warming reaches 1.46, 1.73, and 2.35\,$^\circ$C at mid-century, and 1.59, 2.73, and 5.10\,$^\circ$C at late century (Table~\ref{tab:climate}). The median within-model contrast between SSP5-8.5 and SSP1-2.6 is 0.88\,$^\circ$C at mid-century and 3.53\,$^\circ$C at late century. The latter spans 3.25--5.90\,$^\circ$C. Because contrasts are paired before taking a median, this value need not equal the difference between the two scenario medians.
+
+\begin{table}[t]
+\caption{Median annual warming across six models. Baseline is 1995--2014; temperatures are changes in $^\circ$C.}
+\label{tab:climate}
+\centering\small
+\begin{tabular}{lrr}
+\toprule
+Pathway & 2040--2059 & 2080--2099 \\
+\midrule
+SSP1-2.6 & 1.46 & 1.59 \\
+SSP2-4.5 & 1.73 & 2.73 \\
+SSP5-8.5 & 2.35 & 5.10 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Seasonal rainfall has a less uniform pattern (Figure~\ref{fig:climate}). Late-century median Rabi precipitation changes are +3.3\%, $-$3.0\%, and +14.9\% under the three respective pathways. Each sample includes increases and decreases: the ranges are $-$9.5\% to +12.5\%, $-$21.9\% to +29.1\%, and $-$8.0\% to +57.2\%. Under SSP5-8.5, the median Rabi change switches from $-$5.0\% at mid-century to +14.9\% at late century. An interpretation based on a single horizon would miss this distinction.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{01_climate_pathways.pdf}
+\caption{Paired climate changes in Pakistan. Dots represent individual model runs, diamonds the six-model medians, and vertical lines the sample ranges. The temperature response separates strongly by pathway at late century, while Rabi rainfall retains substantial disagreement.}
+\label{fig:climate}
+\end{figure*}
+
+In the late-century SSP2-4.5 sample, four of six models become both warmer and drier in Rabi. This is a count of climatological changes, not a drought probability or an estimate of compound-event frequency. The small, equally weighted sample is illustrative and carries no local skill weighting.
+
+For decision-making, these findings support evaluation under several seasonal supply conditions. Global mitigation changes the climate context, while domestic water rules determine how available supply reaches users. A positive national rainfall change does not imply improved delta flows. Snow and ice, runoff generation, withdrawals, storage, and routing intervene between climate and Kotri releases. The original timing problem remains relevant across pathways without being causally attributed to climate change by this analysis.
+
+\section{Warming increases cooling exposure and the value of efficiency}
+Cooling degree days, CDD65, accumulate daily mean temperature above 65\,$^\circ$F, approximately 18.3\,$^\circ$C. A daily mean of 75\,$^\circ$F contributes 10\,$^\circ$F-days. The index describes accumulated cooling exposure, not the number of hot days. We use the portal's full-ensemble national indicator separately from the six named temperature and precipitation runs \citep{wbmetadata}.
+
+The historical ensemble median is 4,195.85\,$^\circ$F-days. Relative to that value, future ensemble medians rise by 12.7--22.2\% at mid-century and 14.7--55.8\% at late century, depending on pathway (Table~\ref{tab:cooling}). These are changes between published ensemble medians, not medians of paired model changes. The percentiles supplied with the data describe future levels; they are not confidence intervals for paired changes.
+
+\begin{table}[t]
+\caption{Cooling exposure and efficiency scenarios. The index sets historical cooling electricity to 100 and assumes 25\% higher coefficient of performance (COP).}
+\label{tab:cooling}
+\centering\small
+\begin{tabular}{lrrr}
+\toprule
+& \multicolumn{2}{c}{CDD increase (\%)} & Late-century \\
+Pathway & Mid-century & Late century & energy index \\
+\midrule
+SSP1-2.6 & 12.7 & 14.7 & 91.8 \\
+SSP2-4.5 & 16.0 & 27.2 & 101.7 \\
+SSP5-8.5 & 22.2 & 55.8 & 124.6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We connect this climate indicator to an energy decision using
+\begin{equation}
+I_E=100\,\frac{\mathrm{CDD}_{f}}{\mathrm{CDD}_{h}}\,
+\frac{\mathrm{COP}_{h}}{\mathrm{COP}_{f}},
+\label{eq:cooling}
+\end{equation}
+where $I_E$ is the electricity index and subscripts $h$ and $f$ denote historical and future conditions. Cooled floor area, access to equipment, building characteristics, and operating behavior remain fixed. COP measures cooling supplied per unit of electricity consumed.
+
+A 25\% COP improvement divides electricity requirements by 1.25 at fixed cooling load, equivalent to a 20\% electricity saving. Under late-century SSP1-2.6, that improvement more than offsets the climate-driven increase, giving an index of 91.8. Under SSP5-8.5, the same improvement leaves the index at 124.6. A 50\% COP increase brings the latter to 103.9. Within this linear calculation, fully offsetting the high-forcing increase requires a 55.8\% improvement in COP.
+
+These results place water-management investments within a changing energy context. Pumping and other water services must be planned alongside household and commercial cooling. Efficiency can moderate demand, while electricity supply determines emissions. However, this index does not estimate Pakistan's total electricity consumption, peak load, tariffs, or competition among users. National spatial averages are not population-weighted exposure; actual demand also depends on income, equipment ownership, humidity, electrification, and extreme heat. The governance implication concerns coordinated planning, rather than a quantified forecast of electricity shortages.
+
+\section{Water substitution creates an energy and carbon burden}
+\subsection{Engineering consequences of upstream pumping}
+The original release experiment explored retiming water from Kharif to Rabi. Here we examine a different response: upstream users replace some surface-water withdrawals with groundwater. This is a hypothetical compensation mechanism, not a proposal to pump groundwater into the delta. Whether reduced withdrawals deliver additional water to Kotri depends on allocation enforcement, routing, return flows, and river--aquifer interactions.
+
+Gross pumping energy follows
+\begin{equation}
+E=\frac{\rho gVH}{\eta},
+\label{eq:pumping}
+\end{equation}
+where $\rho=1{,}000$ kg\,m$^{-3}$, $g=9.80665$ m\,s$^{-2}$, $V$ is pumped volume, $H$ is total dynamic head including hydraulic losses, and $\eta$ is wire-to-water efficiency \citep{faopumps}. One MAF is approximately $1.23348\times10^9$ m$^3$; one GWh is $3.6\times10^{12}$ J.
+
+At an assumed head of 50 m and efficiency of 65\%, pumping 1 MAF requires 258.5 GWh. Across the selected head and efficiency combinations, the requirement ranges from 89.6 to 672.0 GWh per MAF. These are sensitivity assumptions, not estimates of a representative Pakistani well.
+
+Electricity source changes the associated carbon burden (Table~\ref{tab:energy}). Using IPCC AR5 life-cycle medians of 490 g \coeq/kWh for gas combined cycle and 48 g \coeq/kWh for utility solar PV yields 126.6 and 12.4 kt \coeq, respectively \citep{ipcc2014}. A half-gas, half-solar energy mix yields 69.5 kt. These technology benchmarks are not Pakistan's observed grid mix or current marginal emissions factors.
+
+\begin{table}[t]
+\caption{Pumping 1 MAF at 50 m head and 65\% efficiency. Source shares refer to delivered electricity. Emissions use literature life-cycle medians.}
+\label{tab:energy}
+\centering\small
+\begin{tabular}{lrr}
+\toprule
+Electricity reference & Energy & Emissions \\
+& (GWh) & (kt \coeq) \\
+\midrule
+Gas combined cycle & 258.5 & 126.6 \\
+Half gas, half solar & 258.5 & 69.5 \\
+Utility solar PV & 258.5 & 12.4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Switching from the gas to solar reference reduces calculated life-cycle emissions by 90.2\%, but leaves abstraction at 1 MAF. If solar pumping instead doubled abstraction, emissions could remain below the gas reference while groundwater withdrawal doubled. This illustrates a possible rebound mechanism, not an estimated behavioral response. Solar irrigation therefore requires groundwater governance alongside emissions objectives \citep{faosolar}.
+
+\subsection{Connection to the historical release experiment}
+The historical replay yielded a mean Rabi deficit of 1.34015 MAF before retiming and 0.47458 MAF after the rule with a 10 MAF planning buffer. If upstream substitution equaled either entire residual volume, central pumping requirements would be 346.4 and 122.7 GWh. The difference, 223.7 GWh, is a conditional gross pumping requirement, not a measured saving. Retiming costs and reservoir energy effects are excluded; no province or aquifer is assigned the withdrawals.
+
+The scale connection makes the original timing finding relevant to energy planning. Reducing a seasonal deficit could alter the amount of alternative supply sought upstream. It does not establish that groundwater is available, sustainable, or needed, or that the accounting transfer can be implemented operationally.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{03_water_energy_carbon.pdf}
+\caption{Water--energy sensitivities and an illustrative carbon constraint. Pumping head and efficiency determine electricity requirements; technology choice determines life-cycle emissions at fixed pumping volume. The carbon allowance in panel C is an analytical assumption, not a national target.}
+\label{fig:energy}
+\end{figure*}
+
+\subsection{A carbon constraint changes the electricity mix}
+Let $s$ denote the solar share of pumping electricity and $B$ an illustrative annual life-cycle emissions allowance in kilotonnes. For the central 1 MAF case, feasibility requires
+\begin{equation}
+\frac{258.5\,[490(1-s)+48s]}{1{,}000}\leq B,
+\qquad 0\leq s\leq1.
+\label{eq:carbon}
+\end{equation}
+A 50 kt allowance requires at least 67.1\% solar electricity. At 25 kt the minimum rises to 89.0\%; at 100 kt it falls to 23.3\%. A 10 kt allowance is infeasible within this two-technology menu because the solar reference alone emits 12.4 kt. This is an analytical emissions constraint, not a least-cost investment optimization.
+
+The central energy requirement is the annual energy equivalent of 147.5 MW of solar at an assumed 20\% capacity factor, or 122.9--163.9 MW at factors of 24--18\%. It is not a standalone pumping-system design: time matching, storage, reserve supply, and distribution losses are excluded. Nor does the calculation establish a hydropower penalty. At unchanged head and volume, moving water through an existing turbine can change generation timing without necessarily reducing annual generation.
+
+For governance, electricity decarbonization and aquifer protection are distinct objectives. Metering, withdrawal limits, financing, and enforceable downstream allocation must accompany technology choices. A cleaner electricity mix cannot certify groundwater sustainability or ecological recovery.
+
+\section{Coordinated adaptation requires water and energy constraints together}
+The combined analysis supports a sequence of connected decisions. First, evaluate environmental flows using timing and flood-related indicators alongside annual volumes. Second, assess candidate rules under several supply conditions, because climate projections do not yield a single reliable seasonal water trajectory. Third, examine the energy and groundwater consequences of alternative responses. Finally, specify monitoring and responsibility for revising the rules.
+
+Figure~\ref{fig:framework} locates the analyses within the broader modeling sequence. Published SSP-based climate pathways provide external context. The historical deficit calculation and illustrative substitution ledger provide a separate connection between water and energy. The missing physical connection is a basin model that translates future climate, demands, and operations into future Kotri releases. The present study should therefore be read as a screening contribution, not a fully coupled forecast.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{04_integrated_assessment_map.pdf}
+\caption{Connection between integrated assessment, climate information, and this project's calculations. Dashed arrows mark physical coupling not simulated here. The cooling indicator uses the portal's full ensemble, separately from the six-model temperature and rainfall sample.}
+\label{fig:framework}
+\end{figure*}
+
+Three decision principles follow. An environmental-flow intervention should identify whether it changes timing, adds water, or shifts demand to another source. Its assessment should state which users bear electricity and water costs, including whether subsidies or financing make access unequal. Its monitoring should distinguish delivered freshwater from proxy compliance and should track groundwater withdrawals separately from electricity emissions. These are proposed assessment criteria; the calculations do not quantify provincial costs or household welfare.
+
+The central governance lesson is that adaptation can transfer pressure among sectors. A policy may improve an environmental-flow account while requiring more pumping, or reduce pumping emissions while leaving aquifer pressure unchanged. Mitigation pathways, efficiency measures, flow rules, and extraction limits address different parts of this problem. Evaluating them together makes the project's connection to climate change governance explicit without assuming that a single water-volume target resolves every objective.
+
+\section{Methods note}
+Published climate data were accessed through the World Bank Climate Change Knowledge Portal API on 24 December 2026, with some historical and mid-century responses reused from the project's earlier archive. The linked collection and metadata describe the downscaled, bias-corrected 0.25-degree CMIP6 products \citep{wbcmip6,wbmetadata}. The unit of aggregation is Pakistan. Monthly temperature and precipitation were obtained for ACCESS-CM2, CanESM5, GFDL-ESM4, MIROC6, MPI-ESM1-2-HR, and MRI-ESM2-0, using member r1i1p1f1. Historical 1995--2014 values were paired within each model with 2040--2059 and 2080--2099 under three pathways.
+
+Precipitation was summed across annual, July--September, and October--March periods. Temperature means used standard-year month lengths. Changes were calculated within each model before summarizing medians and sample ranges. Pathway contrasts likewise paired models before aggregation. The six models were equally weighted, with no local skill weighting or probability assigned to their range. Separate full-ensemble annual CDD65 climatologies supplied the median and p10--p90 levels. Ratios of published CDD medians entered Equation~\ref{eq:cooling}; future percentiles were not interpreted as uncertainty intervals for paired changes.
+
+The pumping model evaluated total dynamic heads of 20, 50, and 100 m; efficiencies of 50\%, 65\%, and 75\%; and substitution fractions of 25\%, 50\%, and 100\%. Solar shares were 0\%, 50\%, and 100\%, with gas supplying the remainder. Three volume anchors were used: 1 MAF and the two residual-deficit means from the earlier historical retiming analysis. This produced 243 combinations. Electricity life-cycle factors and their published ranges were taken from IPCC AR5 Table A.III.2. Carbon allowances and solar capacity factors were explicit scenario assumptions. The calculation excludes groundwater dynamics, irrigation return flows, reservoir routing, and hourly electricity dispatch.
+
+Python, pandas, NumPy, and requests were used to process data; Matplotlib produced the figures. Source archives, model-level tables, scenario outputs, and scripts accompany this manuscript. The workflow comprised retrieving and caching inputs, pairing climate periods, aggregating seasons, calculating cooling indices, applying pumping physics, and translating electricity into life-cycle emissions. Unit conversions and input ranges are explicit in the scripts. This formatting revision did not add an independent validation exercise, and the screening results do not establish operational feasibility.
+
+\textbf{AI use.} ChatGPT/Codex assisted with source retrieval, coding, calculations, figures, drafting, and LaTeX preparation. The accompanying data and scripts make the computational basis available for author review; independent author verification is not documented in this draft. No new GCM, IAM, CWatM, NEST, or MESSAGEix model was run. The course-repository pull-request link remains pending the separate submission procedure.
+
+\section*{Author responsibilities}
+The following responsibilities follow the group's original allocation and do not imply independent execution of the AI-assisted additions. Fajr Fatima's remit is historical flows and their associations with rainfall and upstream conditions. Muhammad Mahasin Irfan's remit is assumptions behind environmental-flow estimates and interpretation of the scenario calculations. Muhammad Usman's remit is climate change, missing variables, and future modeling. Qutab Muhammad's remit is institutions, water governance, and provincial allocation disputes.
+
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt}
+\small
+\bibitem[Awais et~al.(2022)]{awais2022}
+Awais, M., Vinca, A., Parkinson, S., McPherson, M., Byers, E., Willaarts, B., Muhammad, A., \& Riahi, K. (2022).
+Replenishing the Indus Delta through multi-sector transformation.
+\emph{Frontiers in Environmental Science, 10}, 958101.
+\url{https://doi.org/10.3389/fenvs.2022.958101}
+
+\bibitem[FAO(n.d.)]{faopumps}
+Food and Agriculture Organization of the United Nations. (n.d.).
+\emph{Water lifting devices: Water lifting for irrigation}.
+\url{https://www.fao.org/4/ah810e/ah810e04.htm}
+
+\bibitem[FAO(2018)]{faosolar}
+Food and Agriculture Organization of the United Nations. (2018).
+\emph{Positive prospects for solar-powered irrigation systems}.
+\url{https://www.fao.org/energy/news-and-events/news/news-details/Positive-prospects-for-solar-powered-irrigation-systems/en}
+
+\bibitem[IPCC(2014)]{ipcc2014}
+Intergovernmental Panel on Climate Change. (2014).
+Annex III: Technology-specific cost and performance parameters.
+In \emph{Climate Change 2014: Mitigation of Climate Change}, Table A.III.2.
+\url{https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf}
+
+\bibitem[IPCC(2021)]{ipcc2021}
+Intergovernmental Panel on Climate Change. (2021).
+Chapter 1: Framing, context and methods.
+In \emph{Climate Change 2021: The Physical Science Basis}.
+\url{https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-1/}
+
+\bibitem[IPCC(2022)]{ipcc2022}
+Intergovernmental Panel on Climate Change. (2022).
+Annex III: Scenarios and modelling methods.
+In \emph{Climate Change 2022: Mitigation of Climate Change}.
+\url{https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Annex-III.pdf}
+
+\bibitem[World Bank(n.d.-a)]{wbcmip6}
+World Bank. (n.d.-a).
+\emph{CMIP6: Climate Change Knowledge Portal data collections}.
+Accessed 24 December 2026.
+\url{https://worldbank.github.io/climateknowledgeportal/docs/collections/cmip6-x0.25.html}
+
+\bibitem[World Bank(n.d.-b)]{wbmetadata}
+World Bank. (n.d.-b).
+\emph{Climate Change Knowledge Portal metadata}.
+Accessed 24 December 2026.
+\url{https://climateknowledgeportal.worldbank.org/metadata}
+\end{thebibliography}
+\end{document}

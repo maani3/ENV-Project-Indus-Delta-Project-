@@ -1,0 +1,49 @@
+region,scenario,season,variable,model,historical,future,change,units
+PAK,ssp245,JAS,pr,access-cm2,190.12,196.81,3.5188,percent
+PAK,ssp245,JAS,pr,canesm5,113.63,159.47,40.3415,percent
+PAK,ssp245,JAS,pr,gfdl-esm4,184.9,205.46,11.1195,percent
+PAK,ssp245,JAS,pr,miroc6,212.17,225.08,6.0847,percent
+PAK,ssp245,JAS,pr,mpi-esm1-2-hr,179.29,236.09,31.6805,percent
+PAK,ssp245,JAS,pr,mri-esm2-0,178.97,170.6,-4.6768,percent
+PAK,ssp245,JAS,tas,access-cm2,27.9713,30.2712,2.2999,deg C
+PAK,ssp245,JAS,tas,canesm5,27.9486,30.7599,2.8113,deg C
+PAK,ssp245,JAS,tas,gfdl-esm4,27.7338,28.9579,1.2241,deg C
+PAK,ssp245,JAS,tas,miroc6,27.5734,28.8914,1.318,deg C
+PAK,ssp245,JAS,tas,mpi-esm1-2-hr,27.8341,28.6071,0.7729,deg C
+PAK,ssp245,JAS,tas,mri-esm2-0,27.6107,29.3673,1.7566,deg C
+PAK,ssp245,Rabi,pr,access-cm2,140.6,173.51,23.4068,percent
+PAK,ssp245,Rabi,pr,canesm5,157.47,168.69,7.1252,percent
+PAK,ssp245,Rabi,pr,gfdl-esm4,141.75,152.77,7.7743,percent
+PAK,ssp245,Rabi,pr,miroc6,160.66,148.4,-7.631,percent
+PAK,ssp245,Rabi,pr,mpi-esm1-2-hr,149.52,173.35,15.9377,percent
+PAK,ssp245,Rabi,pr,mri-esm2-0,160.22,158.15,-1.292,percent
+PAK,ssp245,Rabi,tas,access-cm2,14.438,16.6352,2.1972,deg C
+PAK,ssp245,Rabi,tas,canesm5,14.382,17.1664,2.7843,deg C
+PAK,ssp245,Rabi,tas,gfdl-esm4,14.2322,15.4457,1.2135,deg C
+PAK,ssp245,Rabi,tas,miroc6,14.1093,15.8559,1.7466,deg C
+PAK,ssp245,Rabi,tas,mpi-esm1-2-hr,14.2014,15.199,0.9976,deg C
+PAK,ssp245,Rabi,tas,mri-esm2-0,13.9297,15.828,1.8983,deg C
+PAK,ssp585,JAS,pr,access-cm2,190.12,215.61,13.4073,percent
+PAK,ssp585,JAS,pr,canesm5,113.63,210.9,85.6024,percent
+PAK,ssp585,JAS,pr,gfdl-esm4,184.9,212.91,15.1487,percent
+PAK,ssp585,JAS,pr,miroc6,212.17,240.34,13.2771,percent
+PAK,ssp585,JAS,pr,mpi-esm1-2-hr,179.29,242.28,35.133,percent
+PAK,ssp585,JAS,pr,mri-esm2-0,178.97,161.7,-9.6497,percent
+PAK,ssp585,JAS,tas,access-cm2,27.9713,30.5851,2.6138,deg C
+PAK,ssp585,JAS,tas,canesm5,27.9486,31.9059,3.9573,deg C
+PAK,ssp585,JAS,tas,gfdl-esm4,27.7338,29.4921,1.7583,deg C
+PAK,ssp585,JAS,tas,miroc6,27.5734,29.4987,1.9253,deg C
+PAK,ssp585,JAS,tas,mpi-esm1-2-hr,27.8341,28.8804,1.0463,deg C
+PAK,ssp585,JAS,tas,mri-esm2-0,27.6107,30.2795,2.6688,deg C
+PAK,ssp585,Rabi,pr,access-cm2,140.6,167.82,19.3599,percent
+PAK,ssp585,Rabi,pr,canesm5,157.47,186.21,18.2511,percent
+PAK,ssp585,Rabi,pr,gfdl-esm4,141.75,123.24,-13.0582,percent
+PAK,ssp585,Rabi,pr,miroc6,160.66,136.38,-15.1127,percent
+PAK,ssp585,Rabi,pr,mpi-esm1-2-hr,149.52,143.17,-4.2469,percent
+PAK,ssp585,Rabi,pr,mri-esm2-0,160.22,150.96,-5.7796,percent
+PAK,ssp585,Rabi,tas,access-cm2,14.438,16.7692,2.3312,deg C
+PAK,ssp585,Rabi,tas,canesm5,14.382,18.2181,3.8361,deg C
+PAK,ssp585,Rabi,tas,gfdl-esm4,14.2322,15.9258,1.6936,deg C
+PAK,ssp585,Rabi,tas,miroc6,14.1093,16.3724,2.2631,deg C
+PAK,ssp585,Rabi,tas,mpi-esm1-2-hr,14.2014,15.8074,1.606,deg C
+PAK,ssp585,Rabi,tas,mri-esm2-0,13.9297,16.9359,3.0062,deg C

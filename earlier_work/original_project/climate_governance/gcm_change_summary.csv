@@ -1,0 +1,9 @@
+region,scenario,season,variable,models,median,minimum,maximum,positive,units
+PAK,ssp245,JAS,pr,6,8.602,-4.677,40.342,5,percent
+PAK,ssp245,JAS,tas,6,1.537,0.773,2.811,6,deg C
+PAK,ssp245,Rabi,pr,6,7.45,-7.631,23.407,4,percent
+PAK,ssp245,Rabi,tas,6,1.822,0.998,2.784,6,deg C
+PAK,ssp585,JAS,pr,6,14.278,-9.65,85.602,5,percent
+PAK,ssp585,JAS,tas,6,2.27,1.046,3.957,6,deg C
+PAK,ssp585,Rabi,pr,6,-5.013,-15.113,19.36,2,percent
+PAK,ssp585,Rabi,tas,6,2.297,1.606,3.836,6,deg C
