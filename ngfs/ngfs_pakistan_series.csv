@@ -1,0 +1,55 @@
+scenario,year,co2_Mt,solar_TWh
+NDCs,2010,148.25,0.0
+NDCs,2015,174.4,0.0
+NDCs,2020,192.82,2.78
+NDCs,2025,222.02,5.56
+NDCs,2030,268.0,13.89
+NDCs,2035,335.03,27.78
+NDCs,2040,408.92,47.22
+NDCs,2045,493.49,72.22
+NDCs,2050,583.54,105.56
+Current Policies,2010,148.25,0.0
+Current Policies,2015,174.4,0.0
+Current Policies,2020,183.2,5.56
+Current Policies,2025,205.13,13.89
+Current Policies,2030,235.39,33.33
+Current Policies,2035,325.76,27.78
+Current Policies,2040,392.04,44.44
+Current Policies,2045,464.78,69.44
+Current Policies,2050,550.08,102.78
+Below 2 °C,2010,148.25,0.0
+Below 2 °C,2015,174.4,0.0
+Below 2 °C,2020,183.15,5.56
+Below 2 °C,2025,183.66,19.44
+Below 2 °C,2030,183.33,58.33
+Below 2 °C,2035,184.57,88.89
+Below 2 °C,2040,182.53,130.56
+Below 2 °C,2045,172.14,188.89
+Below 2 °C,2050,151.9,272.22
+Delayed Transition,2010,148.25,0.0
+Delayed Transition,2015,174.4,0.0
+Delayed Transition,2020,183.2,5.56
+Delayed Transition,2025,205.13,13.89
+Delayed Transition,2030,235.39,33.33
+Delayed Transition,2035,190.13,86.11
+Delayed Transition,2040,172.57,133.33
+Delayed Transition,2045,138.19,219.45
+Delayed Transition,2050,93.94,383.34
+Divergent Net Zero,2010,148.25,0.0
+Divergent Net Zero,2015,174.4,0.0
+Divergent Net Zero,2020,183.2,5.56
+Divergent Net Zero,2025,144.17,36.11
+Divergent Net Zero,2030,140.05,66.67
+Divergent Net Zero,2035,119.64,105.56
+Divergent Net Zero,2040,90.44,172.22
+Divergent Net Zero,2045,56.98,272.22
+Divergent Net Zero,2050,30.98,444.45
+Net Zero 2050,2010,148.25,0.0
+Net Zero 2050,2015,174.4,0.0
+Net Zero 2050,2020,183.19,5.56
+Net Zero 2050,2025,185.42,19.44
+Net Zero 2050,2030,186.87,52.78
+Net Zero 2050,2035,179.42,86.11
+Net Zero 2050,2040,170.0,127.78
+Net Zero 2050,2045,152.03,202.78
+Net Zero 2050,2050,126.86,338.89

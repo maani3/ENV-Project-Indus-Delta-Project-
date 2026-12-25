@@ -1,0 +1,73 @@
+stress,kharif_factor,rabi_factor,cap_maf,rule,years,mean_rabi_deficit_maf,mean_rabi_gain_maf,rabi_deficit_reduction_pct,windows_below_25,added_missed_windows,mean_window_flood_maf
+Historical replay,1.0,1.0,0.5,Observed timing,40,1.34015,0.0,0.0,1,0,121.61209
+Historical replay,1.0,1.0,0.5,Retiming only,40,0.86109,0.47906,35.747,1,0,119.34178
+Historical replay,1.0,1.0,0.5,Rolling flood safeguard,40,0.86128,0.47886,35.732,1,0,119.34277
+Historical replay,1.0,1.0,0.5,Rolling safeguard + 5 MAF buffer,40,0.87378,0.46636,34.799,1,0,119.40527
+Historical replay,1.0,1.0,0.5,Rolling safeguard + 10 MAF buffer,40,0.87378,0.46636,34.799,1,0,119.40527
+Historical replay,1.0,1.0,0.5,Perfect-foresight bound,40,0.91128,0.42886,32.001,1,0,119.59277
+Historical replay,1.0,1.0,1.0,Observed timing,40,1.34015,0.0,0.0,1,0,121.61209
+Historical replay,1.0,1.0,1.0,Retiming only,40,0.44938,0.89077,66.468,1,0,117.40826
+Historical replay,1.0,1.0,1.0,Rolling flood safeguard,40,0.44958,0.89057,66.453,1,0,117.40925
+Historical replay,1.0,1.0,1.0,Rolling safeguard + 5 MAF buffer,40,0.47458,0.86557,64.588,1,0,117.53425
+Historical replay,1.0,1.0,1.0,Rolling safeguard + 10 MAF buffer,40,0.47458,0.86557,64.588,1,0,117.53425
+Historical replay,1.0,1.0,1.0,Perfect-foresight bound,40,0.53802,0.80213,59.854,1,0,117.85144
+Historical replay,1.0,1.0,1.5,Observed timing,40,1.34015,0.0,0.0,1,0,121.61209
+Historical replay,1.0,1.0,1.5,Retiming only,40,0.16798,1.17217,87.466,2,1,116.07714
+Historical replay,1.0,1.0,1.5,Rolling flood safeguard,40,0.19404,1.14611,85.521,1,0,116.20743
+Historical replay,1.0,1.0,1.5,Rolling safeguard + 5 MAF buffer,40,0.20568,1.13447,84.653,1,0,116.26563
+Historical replay,1.0,1.0,1.5,Rolling safeguard + 10 MAF buffer,40,0.20568,1.13447,84.653,1,0,116.26563
+Historical replay,1.0,1.0,1.5,Perfect-foresight bound,40,0.29123,1.04892,78.269,1,0,116.6934
+Drier Rabi,1.0,0.7,0.5,Observed timing,40,1.40073,0.0,0.0,1,0,121.61209
+Drier Rabi,1.0,0.7,0.5,Retiming only,40,0.92008,0.48065,34.314,1,0,119.33386
+Drier Rabi,1.0,0.7,0.5,Rolling flood safeguard,40,0.92028,0.48045,34.3,1,0,119.33485
+Drier Rabi,1.0,0.7,0.5,Rolling safeguard + 5 MAF buffer,40,0.93278,0.46795,33.408,1,0,119.39735
+Drier Rabi,1.0,0.7,0.5,Rolling safeguard + 10 MAF buffer,40,0.93278,0.46795,33.408,1,0,119.39735
+Drier Rabi,1.0,0.7,0.5,Perfect-foresight bound,40,0.97028,0.43045,30.73,1,0,119.58485
+Drier Rabi,1.0,0.7,1.0,Observed timing,40,1.40073,0.0,0.0,1,0,121.61209
+Drier Rabi,1.0,0.7,1.0,Retiming only,40,0.48959,0.91114,65.047,1,0,117.3064
+Drier Rabi,1.0,0.7,1.0,Rolling flood safeguard,40,0.48979,0.91094,65.033,1,0,117.30739
+Drier Rabi,1.0,0.7,1.0,Rolling safeguard + 5 MAF buffer,40,0.51479,0.88594,63.249,1,0,117.43239
+Drier Rabi,1.0,0.7,1.0,Rolling safeguard + 10 MAF buffer,40,0.51479,0.88594,63.249,1,0,117.43239
+Drier Rabi,1.0,0.7,1.0,Perfect-foresight bound,40,0.57823,0.8225,58.72,1,0,117.74958
+Drier Rabi,1.0,0.7,1.5,Observed timing,40,1.40073,0.0,0.0,1,0,121.61209
+Drier Rabi,1.0,0.7,1.5,Retiming only,40,0.18566,1.21507,86.746,2,1,115.88056
+Drier Rabi,1.0,0.7,1.5,Rolling flood safeguard,40,0.21172,1.18901,84.885,1,0,116.01086
+Drier Rabi,1.0,0.7,1.5,Rolling safeguard + 5 MAF buffer,40,0.22336,1.17737,84.054,1,0,116.06905
+Drier Rabi,1.0,0.7,1.5,Rolling safeguard + 10 MAF buffer,40,0.22336,1.17737,84.054,1,0,116.06905
+Drier Rabi,1.0,0.7,1.5,Perfect-foresight bound,40,0.30891,1.09182,77.946,1,0,116.49683
+"Wetter Kharif, drier Rabi",1.2,0.7,0.5,Observed timing,40,1.40073,0.0,0.0,0,0,147.05607
+"Wetter Kharif, drier Rabi",1.2,0.7,0.5,Retiming only,40,0.91955,0.48118,34.352,0,0,144.77516
+"Wetter Kharif, drier Rabi",1.2,0.7,0.5,Rolling flood safeguard,40,0.91955,0.48118,34.352,0,0,144.77516
+"Wetter Kharif, drier Rabi",1.2,0.7,0.5,Rolling safeguard + 5 MAF buffer,40,0.92028,0.48045,34.3,0,0,144.77883
+"Wetter Kharif, drier Rabi",1.2,0.7,0.5,Rolling safeguard + 10 MAF buffer,40,0.93038,0.47035,33.579,0,0,144.82932
+"Wetter Kharif, drier Rabi",1.2,0.7,0.5,Perfect-foresight bound,40,0.91955,0.48118,34.352,0,0,144.77516
+"Wetter Kharif, drier Rabi",1.2,0.7,1.0,Observed timing,40,1.40073,0.0,0.0,0,0,147.05607
+"Wetter Kharif, drier Rabi",1.2,0.7,1.0,Retiming only,40,0.48537,0.91535,65.348,1,1,142.72931
+"Wetter Kharif, drier Rabi",1.2,0.7,1.0,Rolling flood safeguard,40,0.48611,0.91462,65.296,1,1,142.73298
+"Wetter Kharif, drier Rabi",1.2,0.7,1.0,Rolling safeguard + 5 MAF buffer,40,0.48611,0.91462,65.296,1,1,142.73298
+"Wetter Kharif, drier Rabi",1.2,0.7,1.0,Rolling safeguard + 10 MAF buffer,40,0.51111,0.88962,63.511,0,0,142.85798
+"Wetter Kharif, drier Rabi",1.2,0.7,1.0,Perfect-foresight bound,40,0.50606,0.89466,63.871,0,0,142.83275
+"Wetter Kharif, drier Rabi",1.2,0.7,1.5,Observed timing,40,1.40073,0.0,0.0,0,0,147.05607
+"Wetter Kharif, drier Rabi",1.2,0.7,1.5,Retiming only,40,0.17526,1.22547,87.488,1,1,141.28245
+"Wetter Kharif, drier Rabi",1.2,0.7,1.5,Rolling flood safeguard,40,0.17599,1.22473,87.436,1,1,141.28612
+"Wetter Kharif, drier Rabi",1.2,0.7,1.5,Rolling safeguard + 5 MAF buffer,40,0.17599,1.22473,87.436,1,1,141.28612
+"Wetter Kharif, drier Rabi",1.2,0.7,1.5,Rolling safeguard + 10 MAF buffer,40,0.21349,1.18723,84.758,1,1,141.47362
+"Wetter Kharif, drier Rabi",1.2,0.7,1.5,Perfect-foresight bound,40,0.23345,1.16728,83.334,0,0,141.5734
+Both seasons drier,0.75,0.75,0.5,Observed timing,40,1.38947,0.0,0.0,2,0,89.84854
+Both seasons drier,0.75,0.75,0.5,Retiming only,40,0.91298,0.47649,34.293,2,0,87.59111
+Both seasons drier,0.75,0.75,0.5,Rolling flood safeguard,40,0.92548,0.46399,33.393,2,0,87.65361
+Both seasons drier,0.75,0.75,0.5,Rolling safeguard + 5 MAF buffer,40,0.93798,0.45149,32.493,2,0,87.71611
+Both seasons drier,0.75,0.75,0.5,Rolling safeguard + 10 MAF buffer,40,0.95048,0.43899,31.594,2,0,87.77861
+Both seasons drier,0.75,0.75,0.5,Perfect-foresight bound,40,0.97182,0.41765,30.058,2,0,87.88531
+Both seasons drier,0.75,0.75,1.0,Observed timing,40,1.38947,0.0,0.0,2,0,89.84854
+Both seasons drier,0.75,0.75,1.0,Retiming only,40,0.49032,0.89915,64.711,2,0,85.599
+Both seasons drier,0.75,0.75,1.0,Rolling flood safeguard,40,0.51532,0.87415,62.912,2,0,85.724
+Both seasons drier,0.75,0.75,1.0,Rolling safeguard + 5 MAF buffer,40,0.54032,0.84915,61.113,2,0,85.849
+Both seasons drier,0.75,0.75,1.0,Rolling safeguard + 10 MAF buffer,40,0.56532,0.82415,59.314,2,0,85.974
+Both seasons drier,0.75,0.75,1.0,Perfect-foresight bound,40,0.5969,0.79257,57.041,2,0,86.13189
+Both seasons drier,0.75,0.75,1.5,Observed timing,40,1.38947,0.0,0.0,2,0,89.84854
+Both seasons drier,0.75,0.75,1.5,Retiming only,40,0.21502,1.17445,84.525,2,0,84.28565
+Both seasons drier,0.75,0.75,1.5,Rolling flood safeguard,40,0.25252,1.13695,81.826,2,0,84.47315
+Both seasons drier,0.75,0.75,1.5,Rolling safeguard + 5 MAF buffer,40,0.28453,1.10494,79.523,2,0,84.63317
+Both seasons drier,0.75,0.75,1.5,Rolling safeguard + 10 MAF buffer,40,0.32203,1.06744,76.824,2,0,84.82067
+Both seasons drier,0.75,0.75,1.5,Perfect-foresight bound,40,0.3536,1.03587,74.551,2,0,84.97856

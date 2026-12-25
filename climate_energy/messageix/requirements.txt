@@ -1,0 +1,5 @@
+message_ix==3.12.0
+ixmp==3.12.0
+gamspy_base==55.2.0
+gamsapi[transfer]==55.2.0
+pandas

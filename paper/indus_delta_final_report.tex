@@ -1,0 +1,314 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+\usepackage[margin=15mm,columnsep=6mm]{geometry}
+\usepackage{titlesec,microtype}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,array}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage[authoryear,round]{natbib}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{0pt}
+\titleformat{\section}{\normalfont\bfseries\large}{\thesection}{0.5em}{}
+\titleformat{\subsection}{\normalfont\bfseries}{\thesubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{7pt plus 2pt}{3pt}
+\titlespacing*{\subsection}{0pt}{5pt plus 1pt}{2pt}
+\setlength{\textfloatsep}{8pt plus 2pt}
+\setlength{\floatsep}{7pt plus 2pt}
+\setlength{\intextsep}{7pt plus 2pt}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\dbltopfraction}{0.9}
+\setlength{\emergencystretch}{1.5em}
+\setcounter{dbltopnumber}{3}
+\renewcommand{\dblfloatpagefraction}{0.8}
+\newcommand{\coe}{CO$_2$e}
+\newcommand{\todo}[1]{\textcolor{red}{\textbf{[#1]}}}
+\newcommand{\gov}{\textbf{Governance implication.} }
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\begin{document}
+
+\twocolumn[{
+\begin{center}
+{\Large\bfseries Climate, Energy, and Governance Dimensions of Environmental Flow Protection Below Kotri Barrage\par}
+\vspace{6pt}
+Muhammad Usman (27100046) \quad Fajr Fatima (27020334)\\
+Qutab Muhammad (27020007) \quad Muhammad Mahasin Irfan (27100390)\\
+{\small ENGG562/ENV462 Climate Change Governance: Science, Data \& Models, LUMS, 25 December 2026}
+\end{center}
+
+\vspace{2pt}
+\includegraphics[width=\textwidth]{fig_key.pdf}
+\captionof{figure}{Most of the water below Kotri passes in three monsoon months (\textbf{a}), Pakistan becomes warmer in all pathways (\textbf{b}), and pumping to replace canal water causes new emissions (\textbf{c}). To protect the Indus Delta, Pakistan must manage water, energy, and climate together. In \textbf{a}, bars are 1976--2020 means; in \textbf{b}, boxes show the full range of six models and dark lines the medians; in \textbf{c}, error bars show the IPCC factor range.}
+\label{fig:key}
+\vspace{6pt}
+
+\begin{minipage}{\textwidth}\small\textbf{Abstract.} The Indus Delta needs freshwater from below Kotri Barrage in all seasons. Our earlier audit showed that a good annual total can hide long periods of low flow. This report adds the climate, energy, and policy sides of that problem. We use published climate projections and published global scenarios. We also use our own energy calculations and a small optimisation model. Pumping can replace canal water, but it moves the pressure to the power system and the aquifers. Pakistan needs release rules and groundwater limits together with its climate policy.
+\end{minipage}
+\vspace{8pt}
+}]
+
+\section{Introduction}
+Pakistan has a high exposure to climate change. Its annual mean temperature increased by about 0.5\,$^\circ$C in 50 years \citep{adb2017}. Globally, surface temperature in 2011--2020 was about 1.1\,$^\circ$C above the 1850--1900 level \citep{ipcc2023}. Extreme events cause large damage. The 2010 floods affected 14--20 million people \citep{otto2022}. The 2022 floods affected 33 million people \citep{pdna2022}. In 2015, a heat wave in Karachi caused more than 1,200 reported deaths from heatstroke in 10 days \citep{salim2015}.
+
+The Indus Delta shows this problem clearly. Kotri Barrage is the last control point on the river. Water that passes Kotri holds back seawater, supports mangroves and fisheries, and supports farms in the delta. The same water is also in demand upstream for Kharif crops (rice, cotton, sugarcane) and Rabi crops (mainly wheat). Water, energy, and food are thus connected.
+
+People in the delta already feel the effects. A 2019 study by the Pakistan Council of Research in Water Resources reported that seawater intrusion made about 2.2 million acres unproductive \citep{memon2025}. Research by the National Institute of Oceanography shows that nearly 80\% of shallow groundwater sources are too saline by the WHO limit \citep{memon2025}. A Jinnah Institute study reports that more than 1.2 million people left the wider delta region in two decades \citep{afp2025}. These effects have several causes, which include low river flow, sea level, and land use. Climate change is not the only cause.
+
+Our earlier audit used 49 years of official annual totals \citep{ffc2024} and ten-day records for 44 of these years \citep{scribdflows}. In the 1991 Water Apportionment Accord, Sindh proposed 10 million acre-feet (MAF) each year below Kotri \citep[para.~7]{gop1991}. An expert panel later recommended 5,000 cusecs throughout the year and 25 MAF of flood water in each five-year period \citep{gonzalez2005}. In 32 of the 44 years, the annual total was 10 MAF or more. But in 29 of these 32 years, the flow stayed below 5,000 cusecs for at least 60 days in a row (ten-day means). About 84\% of the water passed in July to September (Figure~\ref{fig:key}a). The share under natural flow was about 36\%. We read this value from a published chart \citep{awais2022}, so it is approximate. Therefore, Pakistan must manage the \emph{timing} of water, not only the annual volume.
+
+Several tools are necessary for this problem. Integrated assessment models (IAMs) connect the economy, energy, land, and emissions \citep{ipcc2022}. Global climate models show how the climate reacts to these emissions \citep{ipcc2021}. Basin models show how the climate changes river flow. \citet{awais2022} connected a water model (CWatM) with a MESSAGEix-based planning model (NEST) for the Indus. Their scenarios use SSP2 and RCP6.0. They found that stronger environmental flows increase the groundwater share of water supply from 43--50\% to 59--66\%.
+
+Pakistan's own CO$_2$ emissions are small on a global scale: 212 million tonnes in 2025, or 0.54\% of the world total \citep{owid2026}. But its adaptation choices affect its energy use, its budget, and its aquifers.
+
+The institutions are divided. The Accord shares water between provinces \citep{anwar2018}. Climate targets are in the Nationally Determined Contribution (NDC) 3.0 \citep{gop2025ndc}. NDC 3.0 sets a 2035 target of 17\% (unconditional) to 50\% (conditional) below business-as-usual. The 2021 NDC sets the 2030 target \citep{gop2021}. Adaptation goals are in the National Adaptation Plan \citep{mocc2023}. In April 2025, India put the Indus Waters Treaty ``in abeyance''. On 31 August 2026, a Court of Arbitration decided that the treaty does not permit this \citep{pca2026}. India rejected the decision.
+
+We ask four questions:
+\begin{enumerate}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\item How can climate and emissions paths change for Pakistan?
+\item How does warming change the need for cooling electricity?
+\item What happens to energy, emissions, and water if pumping replaces canal water?
+\item Which policy actions can protect the delta?
+\end{enumerate}
+Each question gives one key output. Section~\ref{s:clim} compares climate and emissions scenarios. Section~\ref{s:cool} calculates the cooling need. Section~\ref{s:pump} calculates the effects of pumping and tests the choices in MESSAGEix. Section~\ref{s:gov} gives a policy brief for adaptation and mitigation.
+
+\section{Lower emissions limit warming, but Rabi rainfall stays uncertain}\label{s:clim}
+We compared six climate models (CMIP6) for Pakistan \citep{wbcmip6}. We used three pathways: SSP1-2.6 (strong mitigation), SSP2-4.5 (medium), and SSP5-8.5 (very high, a stress test). All values are changes from 1995--2014.
+
+\begin{table}[h]
+\centering\footnotesize
+\caption{Climate change in Pakistan (medians of six models).}
+\label{tab:climate}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrr}
+\toprule
+& \multicolumn{2}{c}{Warming ($^\circ$C)} & Rabi rain 2080--99\\
+Pathway & 2040--59 & 2080--99 & \% (range)\\
+\midrule
+SSP1-2.6 & +1.46 & +1.59 & +3.3 ($-9.5$ to $+12.5$)\\
+SSP2-4.5 & +1.73 & +2.73 & $-3.0$ ($-21.9$ to $+29.1$)\\
+SSP5-8.5 & +2.35 & +5.10 & +14.9 ($-8.0$ to $+57.2$)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_climate.pdf}
+\caption{Climate change for Pakistan in six models, compared with 1995--2014. \textbf{a}, Annual warming. \textbf{b}, Rabi (October to March) rainfall. Dots, models; boxes, full range; dark lines, medians.}
+\label{fig:climate}
+\end{figure*}
+
+Every model shows warming in every pathway (Table~\ref{tab:climate}, Figure~\ref{fig:climate}). Rabi (October to March) rainfall is different. Some models show more rain and some show less. Under SSP5-8.5, the median changes from $-5.0$\% at mid-century to $+14.9$\% at late century. National rainfall also does not show snow, glacier melt, or reservoir operation. So more rain in the median does not mean more water at Kotri.
+
+
+\subsection{Published emissions scenarios give very different futures}
+We also read Pakistan results for six NGFS Phase 2 scenarios from the IPCC AR6 Scenario Explorer \citep{byers2022}. An IAM (GCAM 5.3) made these results. They are separate from the climate model results above.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_ngfs.pdf}
+\caption{Pakistan in six NGFS Phase 2 scenarios (GCAM 5.3). \textbf{a}, CO$_2$ emissions. \textbf{b}, Electricity by source in 2050. \textbf{c}, Solar electricity.}
+\label{fig:ngfs}
+\end{figure*}
+\begin{table}[h]
+\centering\footnotesize\setlength{\tabcolsep}{2.5pt}
+\caption{Pakistan results by scenario (GCAM 5.3).}
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{CO$_2$ (Mt)} & \multicolumn{2}{c}{Share in 2050 (\%)}\\
+Scenario & 2030 & 2050 & Solar & Gas\\
+\midrule
+NDCs & 268 & 584 & 13 & 41\\
+Current Policies & 235 & 550 & 14 & 39\\
+Below 2\,$^\circ$C & 183 & 152 & 35 & 13\\
+Delayed Transition & 235 & 94 & 43 & 8\\
+Divergent Net Zero & 140 & 31 & 45 & 6\\
+Net Zero 2050 & 187 & 127 & 43 & 8\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+Figure~\ref{fig:ngfs} shows the results. In 2050, emissions are between 31 and 584 Mt CO$_2$. In this model, the NDCs scenario is a little higher than Current Policies. Thus, these results do not show that current pledges decrease emissions. Solar supplies 13--14\% of electricity in the first two scenarios and 35--45\% in the other four. These results have limits. They come from one model. They include no water balance for the delta. Hydropower is the same in all six scenarios. They are not a forecast.
+
+\gov Global mitigation changes the level of warming that Pakistan must adapt to. The Indus River System Authority (IRSA) must not use one rainfall forecast for Kotri release rules. It must test the rules for wet and dry conditions and set clear drought triggers.
+
+\section{Warming increases the need for cooling electricity}\label{s:cool}
+Cooling degree days (CDD65) measure how much the daily temperature is above 18.3\,$^\circ$C \citep{wbmeta}. The historical median for Pakistan is 4,196\,$^\circ$F-days. We calculated a cooling electricity index:
+\begin{equation}
+I_E = 100\,\frac{\mathrm{CDD}_f}{\mathrm{CDD}_h}\,\frac{\mathrm{COP}_h}{\mathrm{COP}_f}
+\end{equation}
+Here $h$ is historical and $f$ is future. COP is the cooling that an appliance gives for each unit of electricity. The historical index is 100.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_cooling.pdf}
+\caption{Cooling need. \textbf{a}, Cooling degree days (boxes, 10th to 90th percentile; dark lines, ensemble median). \textbf{b}, Cooling electricity index for 2080--2099.}
+\label{fig:cooling}
+\end{figure*}
+\begin{table}[h]
+\centering\footnotesize
+\caption{Increase in CDD65, and the cooling electricity index for 2080--2099.}
+\label{tab:cooling}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{CDD increase (\%)} & \multicolumn{2}{c}{Index with COP}\\
+Pathway & 2040--59 & 2080--99 & +25\% & +50\%\\
+\midrule
+SSP1-2.6 & 12.7 & 14.7 & 91.8 & 76.5\\
+SSP2-4.5 & 16.0 & 27.2 & 101.7 & 84.8\\
+SSP5-8.5 & 22.2 & 55.8 & 124.6 & 103.9\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+Figure~\ref{fig:cooling} and Table~\ref{tab:cooling} show that better appliances help. A 25\% higher COP is sufficient only under SSP1-2.6. Under SSP5-8.5, even a 50\% higher COP is not sufficient. The index includes climate only. Population, income, and more air conditioners can increase demand further.
+
+\gov Cooling is an adaptation need, and efficiency also decreases emissions. The National Energy Efficiency and Conservation Authority (NEECA) and the power regulator (NEPRA) must set minimum efficiency standards for air conditioners. Power plans must test demand under the warmer pathways.
+
+\section{Pumping can replace canal water, but it moves the pressure to energy and aquifers}\label{s:pump}
+The \emph{Rabi deficit} is the volume that is missing when the flow below Kotri is less than 5,000 cusecs in October to March. Its mean is 1.34 MAF each year. Low Rabi flow can be improved in two ways: move water from Kharif to Rabi, or decrease canal use upstream. If farmers then use groundwater, pumping needs electricity:
+\begin{equation}
+E=\frac{\rho g V H}{\eta}
+\end{equation}
+Here $\rho$ is water density, $g$ is gravity, $V$ is volume, $H$ is pumping head, and $\eta$ is efficiency \citep{faopumps}. With a 50\,m head and 65\% efficiency, 1 MAF needs 258.5 GWh. For 20--100\,m and 50--75\%, the range is 89.6--672.0 GWh (Figure~\ref{fig:energy}).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_energy.pdf}
+\caption{Pumping energy and emissions for 1 MAF. \textbf{a}, Electricity by pumping head and efficiency. \textbf{b}, Life-cycle emissions by power source. \textbf{c}, Gas and solar mix compared with an example 50 kt CO$_2$e limit. \textbf{b}, \textbf{c}: 50\,m head, 65\% efficiency.}
+\label{fig:energy}
+\end{figure*}
+
+Our earlier retiming experiment moved at most 1 MAF each year from Kharif to Rabi. Its rule keeps 25 MAF of flood water in each five-year period, plus a 10 MAF buffer. It decreased the mean Rabi deficit from 1.34 to 0.47 MAF. If pumping covered the deficit, retiming would decrease the pumping need from 346.4 to 122.7 GWh. This is a calculated value, not a measured saving.
+
+\begin{table}[h]
+\centering\footnotesize
+\caption{Life-cycle emissions of pumping (kt \coe) \citep{ipcc2014}. Retiming changes the volume.}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrr}
+\toprule
+Electricity (g/kWh) & 1 MAF & 1.34 MAF & 0.47 MAF\\
+\midrule
+Gas (490) & 126.6 & 169.7 & 60.1\\
+Half gas, half solar & 69.5 & 93.2 & 33.0\\
+Solar (48) & 12.4 & 16.6 & 5.9\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+Solar decreases emissions by 90.2\% compared with gas. It does not decrease the water that farmers pump. A limit of 50 kt \coe\ for 1 MAF needs at least 67.1\% solar. Limits of 100 kt and 25 kt need 23.3\% and 89.0\%. A 10 kt limit is not possible with these two sources. Cheap solar pumping can also increase pumping and empty aquifers \citep{faosolar}.
+
+For the national power system, this load is small. 346.4 GWh is about 0.13--0.15\% of the generation that the NGFS scenarios give for 2030. The local water risk can still be large.
+
+\subsection{A small optimisation model tests the choices}
+We made a one-node MESSAGEix model for 2030--2050. It covers the Rabi deficit at the lowest cost. It can use retimed water, pumped groundwater, or leave a deficit. It is not a global IAM, and it does not simulate rivers or aquifers.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_mx.pdf}
+\caption{MESSAGEix results for 2030. \textbf{a}, How the Rabi deficit is covered. \textbf{b}, Pumping emissions. Red bar, gas power; yellow bars, solar power. ``Drier'' is 25\% less flow in both seasons. This case and the 0.25 MAF pumping limit are our assumptions.}
+\label{fig:mx}
+\end{figure}
+
+Figure~\ref{fig:mx} shows the results. With no retiming, the model pumps 1.34 MAF. If only gas is available, emissions are 169.7 kt \coe. If solar is available, the model selects it, and emissions decrease to 16.6 kt. With retiming, the model uses 0.87 MAF of retimed water, and emissions decrease to 5.9 kt. Thus, most of the decrease comes from solar power, not from retiming. But retiming decreases the discounted cost of the solar case from USD 281 million to USD 99 million. This result does not include the cost of the lost flood volume. In the drier case, flow is 25\% lower in both seasons. With this case and a pumping limit, 0.32 MAF of the deficit stays without supply.
+
+We also tested 12 combinations of solar cost and gas price, without retiming. The model selected solar in 9 of them. It selected gas in 3 tests: solar at USD 1,800 per kW with gas at USD 6 per MMBtu, and solar at USD 2,500 with gas at USD 6 or USD 11. At our central costs (USD 691 and USD 11), solar is the cheaper source.
+
+\gov Cost and emissions policy support solar power, but they do not limit pumping. Pakistan needs metering and groundwater limits before it gives more solar tubewell support. The Carbon Levy started on 1 July 2025 at Rs.~2.50 per litre and increases to Rs.~5.00 in FY2026--27 \citep{gop2025finance}. Its money is not reserved for water or delta adaptation.
+
+\section{Delta protection needs flow rules, groundwater limits, and shared institutions}\label{s:gov}
+Water, energy, agriculture, and climate policy have different owners. The 18th Constitutional Amendment gave more power to the provinces \citep{rana2020}. Provinces manage irrigation and agriculture. The federal level keeps inter-provincial water, national power planning, and climate reports. The Accord plans canal allocations for each ten-day period (para.~14). But for Kotri, it only asks for more studies (para.~7) \citep{gop1991}. It gives no ten-day release schedule. No single body connects these subjects.
+
+People in the delta pay the cost of this gap. The population of Kharo Chan decreased from 26,000 in 1981 to 11,000 in 2023, and boats bring drinking water to Keti Bandar \citep{afp2025}. Saline groundwater and lost farmland can also decrease income and food supply. For these families, adaptation is not only a flow target. It also includes safe drinking water, support for fishing and farming, and help for people who must move. Better flows can decrease the salinity, but they cannot remove all causes of migration.
+
+Table~\ref{tab:policy} gives a policy brief. Adaptation (A) decreases harm from climate change. Mitigation (M) decreases emissions. The National Water Policy \citep{mowr2018} gives a starting point. The dates are our proposals.
+
+\begin{table*}[t]
+\centering\footnotesize
+\caption{Policy actions, owners, dates, and checks.}
+\label{tab:policy}
+\begin{tabularx}{\linewidth}{LcLlL}
+\toprule
+Action & Type & Owner & When & How to check\\
+\midrule
+Publish ten-day Kotri release schedules, dry-year triggers, and five-year flood accounts & A & IRSA, Ministry of Water Resources, Council of Common Interests & 2026--27 & Public ten-day flow record; low-flow days; flood volume\\
+\addlinespace
+Meter tubewells and set groundwater limits before solar support; buy surplus solar power & A, M & Provincial agriculture departments, NEPRA, Power Division & 2027--28 & Pumping records; groundwater level; power export\\
+\addlinespace
+Set stricter efficiency standards for air conditioners; test warmer pathways in power plans & A, M & NEECA, NEPRA, Power Division & 2027--29 & Compliance checks; peak load tests\\
+\addlinespace
+Connect climate finance to freshwater delivery, mangrove recovery, safe drinking water, and support for delta families & A, M & Ministry of Climate Change, Planning Commission, Sindh departments & 2027--35 & Salinity and mangrove surveys; families with safe water; income and migration surveys; NDC reports\\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+The order of actions is important. First, measure the flows and the pumping. Then limit the pumping and improve efficiency. Decide on large storage projects after that, because future rainfall is uncertain and dams stay in use for many decades.
+
+Retiming has a cost in flood water, and delta ecology also needs floods. A release rule must protect both. It must also state which users take a shortage in a dry year, so that delta communities do not take it by default.
+
+\gov Kotri flow is not only a water dispute between provinces. The Council of Common Interests must connect release rules, groundwater limits, climate targets, and power plans. Delta communities must have a voice in these decisions.
+
+\section{Methods note}
+\textbf{Data.} We downloaded monthly temperature and rainfall for Pakistan from the World Bank Climate Change Knowledge Portal on 24 December 2026 \citep{wbcmip6,wbmeta}. The six models are ACCESS-CM2, CanESM5, GFDL-ESM4, MIROC6, MPI-ESM1-2-HR, and MRI-ESM2-0 (member r1i1p1f1). CDD65 medians come from the full portal ensemble. Annual flow totals come from the Federal Flood Commission \citep{ffc2024}. Ten-day flows (1976--77 to 2019--20) come from a public compilation with an unknown author \citep{scribdflows}. They are not an official release, so we compared them with the official totals. \todo{Add the date you downloaded the flow data}. Emissions factors come from IPCC AR5 Table A.III.2 \citep{ipcc2014}. We read the NGFS results from the AR6 Scenario Explorer (guest access, 25 December 2026) \citep{byers2022}.
+
+\textbf{Workflow and tools.} We used Python with pandas, NumPy, SciPy, requests, and Matplotlib. First, we audited historical flows (\url{analyze.py}) and tested the retiming rule (\url{release_stress.py}). Second, we compared each climate model with its own historical period and then took medians (\url{extend_climate.py}). Third, we calculated the cooling index (\url{cooling_energy.py}) and pumping energy and emissions for 243 input combinations (\url{water_energy.py}). Fourth, we ran the optimisation model (\url{kotri_messageix.py}). We converted EJ to TWh with 1 EJ = 277.78 TWh.
+
+\textbf{MESSAGEix model.} We used message\_ix 3.12.0 with GAMS 55.2, one node, periods 2030, 2040, and 2050, and a 10\% discount rate. Pumping uses a 50\,m head and 65\% efficiency. Gas costs and efficiency (55\%) follow IPCC AR5, converted to 2024 dollars with a factor of 1.44. Solar capital cost is USD 691 per kW \citep{irena2025}. We assumed the gas price (USD 11/MMBtu), solar fixed cost (USD 10 per kW per year), solar capacity factor (20\%), shortage penalty, and pumping limit. Retiming has no cost in the model. Solar matches pumping on an annual basis only, so the necessary Rabi-season capacity is probably higher.
+
+\textbf{Assumptions and checks.} The six models have equal weight. Climate values are national averages. The cooling index keeps the cooling service constant. The annual sums of the ten-day flows agreed with the official totals in all 44 common years (mean absolute difference 0.018 MAF). The MESSAGEix model gave the same pumping energy and emissions as the direct calculation. NGFS inputs are rounded to 0.01 EJ, so small shares are approximate. No basin hydrology model was run. Thus, we cannot predict future Kotri flow.
+
+\textbf{Code and data.} Pull Request: \todo{add the course repository Pull Request URL}.
+
+\textbf{AI use.} We used ChatGPT/Codex and Gemini for script structure, debugging, figures, literature checks, drafts, and LaTeX. We used Claude (Anthropic) to build and run the MESSAGEix model and to get the Scenario Explorer values. Claude also made the report figures, checked sources, and rewrote the text in simple English. \todo{State how your group verified the code, numbers, and citations}.
+
+\section{Author contributions}
+\todo{Confirm each role, then remove this note}\\
+\textbf{Fajr Fatima:} analysed historical flows and their relation with rainfall and upstream conditions.\\
+\textbf{Muhammad Mahasin Irfan:} examined the assumptions of environmental-flow estimates and interpreted the scenario calculations.\\
+\textbf{Muhammad Usman:} worked on climate change, missing variables, and future modelling.\\
+\textbf{Qutab Muhammad:} worked on institutions, water governance, and provincial allocation disputes.
+
+\begin{thebibliography}{99}
+\footnotesize\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem[Agence France-Presse(2025)]{afp2025} Agence France-Presse. (2025, August 5). Death of a delta: Pakistan's Indus sinks and shrinks. \emph{Dawn}. \url{https://www.dawn.com/news/1928880}
+\bibitem[Anwar and Bhatti(2018)]{anwar2018} Anwar, A. A., \& Bhatti, M. T. (2018). Pakistan's Water Apportionment Accord of 1991: 25 years and beyond. \emph{Journal of Water Resources Planning and Management, 144}(1), 05017015.
+\bibitem[Awais et~al.(2022)]{awais2022} Awais, M., Vinca, A., Parkinson, S., McPherson, M., Byers, E., Willaarts, B., Muhammad, A., \& Riahi, K. (2022). Replenishing the Indus Delta through multi-sector transformation. \emph{Frontiers in Environmental Science, 10}, 958101. \url{https://doi.org/10.3389/fenvs.2022.958101}
+\bibitem[Byers et~al.(2022)]{byers2022} Byers, E., Krey, V., Kriegler, E., Riahi, K., et al. (2022). \emph{AR6 Scenarios Database hosted by IIASA}. \url{https://doi.org/10.5281/zenodo.5886911}; \url{https://data.ece.iiasa.ac.at/ar6/}
+\bibitem[Chaudhry(2017)]{adb2017} Chaudhry, Q. U. Z. (2017). \emph{Climate change profile of Pakistan}. Asian Development Bank. \url{https://www.adb.org/publications/climate-change-profile-pakistan}
+\bibitem[FAO(n.d.)]{faopumps} Food and Agriculture Organization. (n.d.). \emph{Water lifting devices: Water lifting for irrigation}. \url{https://www.fao.org/4/ah810e/ah810e04.htm}
+\bibitem[FAO(2018)]{faosolar} Food and Agriculture Organization. (2018). \emph{Positive prospects for solar-powered irrigation systems}. \url{https://www.fao.org/energy/news-and-events/news/news-details/Positive-prospects-for-solar-powered-irrigation-systems/en}
+\bibitem[``Copy of Graphs''(n.d.)]{scribdflows} Copy of graphs Sindh barrage new. (n.d.). [Compilation, author unknown]. \emph{Scribd}. \url{https://fr.scribd.com/document/522852879/Copy-of-Graphs-Sindh-Barrage-new}
+\bibitem[Federal Flood Commission(2024)]{ffc2024} Federal Flood Commission. (2024). \emph{Annual flood report 2024}. Ministry of Water Resources, Government of Pakistan. \url{https://www.ffc.gov.pk/wp-content/uploads/2025/08/ANNUAL-REPORT-2024-FFC.pdf}
+\bibitem[Gonz\'alez et~al.(2005)]{gonzalez2005} Gonz\'alez, F. J., Schultz, B., \& Basson, T. (2005). \emph{Final report of the International Panel of Experts for review of studies on water escapages below Kotri Barrage}. Government of Pakistan.
+\bibitem[Government of Pakistan(1991)]{gop1991} Government of Pakistan. (1991). \emph{Apportionment of the waters of the Indus River System between the provinces}. \href{https://mowr.gov.pk/SiteImage/Misc/files/APPORTIONMENT-OF-THE-WATERS-OF-THE-INDUS-RIVER-SYSTEM-1991.pdf}{mowr.gov.pk (PDF)}
+\bibitem[Government of Pakistan(2021)]{gop2021} Government of Pakistan. (2021). \emph{Updated Nationally Determined Contributions 2021}. UNFCCC.
+\bibitem[Government of Pakistan(2025a)]{gop2025finance} Government of Pakistan. (2025a). \emph{Finance Act, 2025}. \url{https://fbr.gov.pk/Budget2025-26/FinanceBill/Finance-Bill-2025.pdf}
+\bibitem[Government of Pakistan(2025b)]{gop2025ndc} Government of Pakistan. (2025b). \emph{Pakistan's Nationally Determined Contribution (NDC) 3.0}. UNFCCC. \url{https://unfccc.int/sites/default/files/2025-09/Pakistan_NDC3.0_24%20Sep.pdf}
+\bibitem[Government of Pakistan et~al.(2022)]{pdna2022} Government of Pakistan, Asian Development Bank, European Union, United Nations Development Programme, \& World Bank. (2022). \emph{Pakistan floods 2022: Post-disaster needs assessment, main report}. \href{https://global-prod.acquia.undp.org/sites/g/files/zskgke326/files/2022-12/Pakistan\%20PDNA\%20Main\%20Report\%20-\%20Final.pdf}{undp.org (PDF)}
+\bibitem[IPCC(2014)]{ipcc2014} Intergovernmental Panel on Climate Change. (2014). Annex III: Technology-specific cost and performance parameters. In \emph{Climate change 2014: Mitigation of climate change}. \url{https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf}
+\bibitem[IPCC(2021)]{ipcc2021} Intergovernmental Panel on Climate Change. (2021). Chapter 1: Framing, context and methods. In \emph{Climate change 2021: The physical science basis}. \url{https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-1/}
+\bibitem[IPCC(2022)]{ipcc2022} Intergovernmental Panel on Climate Change. (2022). Annex III: Scenarios and modelling methods. In \emph{Climate change 2022: Mitigation of climate change}. \url{https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Annex-III.pdf}
+\bibitem[IPCC(2023)]{ipcc2023} Intergovernmental Panel on Climate Change. (2023). \emph{Climate change 2023: Synthesis report. Summary for policymakers}. \url{https://www.ipcc.ch/report/ar6/syr/}
+\bibitem[IRENA(2025)]{irena2025} International Renewable Energy Agency. (2025). \emph{Renewable power generation costs in 2024}. \url{https://www.irena.org/Publications/2025/Jun/Renewable-Power-Generation-Costs-in-2024}
+\bibitem[Memon and Soomro(2025)]{memon2025} Memon, A. H., \& Soomro, A. G. (2025, March 3). Agriculture: The slow death of the Indus Delta. \emph{Dawn}. \url{https://www.dawn.com/news/1895480}
+\bibitem[Ministry of Climate Change(2023)]{mocc2023} Ministry of Climate Change and Environmental Coordination. (2023). \emph{National Adaptation Plan Pakistan 2023}.
+\bibitem[Ministry of Water Resources(2018)]{mowr2018} Ministry of Water Resources. (2018). \emph{National Water Policy of Pakistan}.
+\bibitem[Otto et~al.(2022)]{otto2022} Otto, F. E. L., Zachariah, M., Saeed, F., Siddiqi, A., Shahzad, K., et al. (2022). \emph{Climate change likely increased extreme monsoon rainfall, flooding highly vulnerable communities in Pakistan}. World Weather Attribution. \url{https://www.worldweatherattribution.org/wp-content/uploads/Pakistan-floods-scientific-report.pdf}
+\bibitem[Our World in Data(2026)]{owid2026} Our World in Data. (2026). \emph{CO$_2$ and greenhouse gas emissions dataset}. Accessed 25 December 2026. \url{https://github.com/owid/co2-data}
+\bibitem[Permanent Court of Arbitration(2026)]{pca2026} Permanent Court of Arbitration. (2026, August 31). \emph{Press release: Award on the status of the Indus Waters Treaty and order on interim measures}. \href{https://www.italaw.com/sites/default/files/case-documents/pca/PCA-2023-01/italaw181268432%20-%20Pakistan%20v.%20India%20-%20PCA%20Press%20Release%20-%20Award%20on%20Status%20of%20Indus%20Waters%20Treaty%20and%20Order%20on%20Interim%20Measures%2C%20August%2031%2C%202026.pdf}{italaw.com press release (PDF)}
+\bibitem[Rana(2020)]{rana2020} Rana, M. A. (2020). Decentralization experience in Pakistan: The 18th Constitutional Amendment. \emph{Asian Journal of Management Cases, 17}(1), 61--84. \url{https://doi.org/10.1177/0972820119892720}
+\bibitem[Salim et~al.(2015)]{salim2015} Salim, A., Ahmed, A., Ashraf, N., \& Ashar, M. (2015). Deadly heat wave in Karachi, July 2015: Negligence or mismanagement? \emph{International Journal of Occupational and Environmental Medicine, 6}, 249.
+\bibitem[World Bank(n.d.-a)]{wbcmip6} World Bank. (n.d.-a). \emph{CMIP6: Climate Change Knowledge Portal data collections}. Accessed 24 December 2026. \url{https://worldbank.github.io/climateknowledgeportal/docs/collections/cmip6-x0.25.html}
+\bibitem[World Bank(n.d.-b)]{wbmeta} World Bank. (n.d.-b). \emph{Climate Change Knowledge Portal metadata}. Accessed 24 December 2026. \url{https://climateknowledgeportal.worldbank.org/metadata}
+\end{thebibliography}
+\end{document}
